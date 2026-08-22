@@ -62,6 +62,7 @@ See [`TRADEMARKS.md`](TRADEMARKS.md).
 - [`TRADEMARKS.md`](TRADEMARKS.md) — OYM name, seal, and certification-mark rules.
 - [`CONTRIBUTING.md`](CONTRIBUTING.md) — Contribution and proposed-change process.
 - [`NOTICE.md`](NOTICE.md) — Copyright and repository notices.
+- [`ARCHITECTURE.md`](ARCHITECTURE.md) — Architecture.
 - [`LICENSE`](LICENSE) — Apache License 2.0.
 
 ## Design Principle
