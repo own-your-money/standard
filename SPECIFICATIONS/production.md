@@ -567,7 +567,7 @@ Such production shall:
 - Not create a right to self-certification.
 - Not create a right to certify another producer.
 
-The current temporary authorization for iris is defined in the OYM Certification Registry.
+The current temporary authorization for iris swiss gmbh is defined in the OYM Certification Registry.
 
 See [`../REGISTRY.md`](../REGISTRY.md).
 

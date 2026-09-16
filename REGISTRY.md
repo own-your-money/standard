@@ -42,9 +42,9 @@ An organization shall not represent itself as a Certified Production Organizatio
 
 The following organizations are currently recognized as Licensed Certification Partners.
 
-### 3.1 iris
+### 3.1 iris swiss gmbh
 
-**Organization:** iris
+**Organization:** iris swiss gmbh
 
 **Status:** Licensed Certification Partner
 
@@ -64,24 +64,24 @@ The following organizations are currently recognized as Licensed Certification P
 
 ### Scope and Conditions
 
-iris is currently recognized as a Licensed Certification Partner for the purpose of developing, testing, evaluating, and strengthening the OYM certification system.
+iris swiss gmbh is currently recognized as a Licensed Certification Partner for the purpose of developing, testing, evaluating, and strengthening the OYM certification system.
 
-iris is exceptionally permitted to produce OYMs for research, testing, and standards-validation purposes for a limited period, notwithstanding the general separation between Certification Partners and Certified Production Organizations.
+iris swiss gmbh is exceptionally permitted to produce OYMs for research, testing, and standards-validation purposes for a limited period, notwithstanding the general separation between Certification Partners and Certified Production Organizations.
 
-This authorization does not make iris a Certified Production Organization.
+This authorization does not make iris swiss gmbh a Certified Production Organization.
 
-OYMs produced by iris under this temporary authorization:
+OYMs produced by iris swiss gmbh under this temporary authorization:
 
 - Shall not be represented as produced by a Certified Production Organization.
 - Shall not be represented as OYM-certified production.
 - Shall not carry the OYM Standard Seal.
-- Shall not be presented as certified products solely because they were produced by iris.
+- Shall not be presented as certified products solely because they were produced by iris swiss gmbh.
 - Shall be clearly distinguishable from production released under a Certified Production Organization authorization.
 - May be used for research, testing, demonstrations, validation, process development, and standards evaluation.
 
-iris shall not issue certification to itself under this authorization.
+iris swiss gmbh shall not issue certification to itself under this authorization.
 
-iris shall not certify another producer unless and until OYM formally grants the applicable certification authority and the necessary independent certification conditions have been established.
+iris swiss gmbh shall not certify another producer unless and until OYM formally grants the applicable certification authority and the necessary independent certification conditions have been established.
 
 The temporary production authorization exists solely to support development and validation of the OYM Open Standard and certification system.
 
@@ -203,7 +203,7 @@ An authorization that has reached its defined end date and has not been renewed.
 
 | Organization | Licensed Certification Partner | Certified Production Organization | Temporary Production Authorization | May Certify Itself | May Certify Others | OYM Standard Seal |
 |---|---:|---:|---:|---:|---:|---:|
-| iris | Yes | No | Yes | No | No | No (OYM - test stamp - yes) |
+| iris swiss gmbh | Yes | No | Yes | No | No | No (OYM - test stamp - yes) |
 
 ## 12. Version History
 
